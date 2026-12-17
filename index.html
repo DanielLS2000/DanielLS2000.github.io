@@ -3,7 +3,7 @@
 <head>
     <meta charset="utf-8"/>
     <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-    <title>Daniel | Developer Portfolio</title>
+    <title>Daniel Lima | Portfólio Full-Stack</title>
     
     <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
     
@@ -161,9 +161,12 @@
                 <h1 class="font-h1 text-5xl md:text-7xl text-white tracking-tighter uppercase animate-idle inline-block">
                     DANIEL LIMA DE SOUSA
                 </h1>
-                <div class="h-8 overflow-hidden flex items-center justify-center relative mt-2">
-                    <span id="tech-glitch-text" class="font-code-sm text-lg text-primary-container uppercase tracking-widest font-bold">Desenvolvimento FullStack</span>
+                <div class="min-h-8 overflow-hidden flex items-center justify-center relative mt-2">
+                    <span id="tech-glitch-text" class="font-code-sm text-sm sm:text-lg text-primary-container uppercase tracking-widest font-bold">Engenharia Full-Stack</span>
                 </div>
+                <p class="font-body-md text-xs sm:text-sm text-on-surface-variant max-w-2xl mx-auto px-4 mt-1" data-i18n="hero_subtitle">
+                    Desenvolvedor Full-Stack • Python &amp; TypeScript • Infraestrutura Linux • Automação &amp; IA
+                </p>
             </div>
 
             <div class="flex flex-col items-center gap-4 z-10 mt-4 w-full">
@@ -197,100 +200,126 @@
                 <button id="prev-btn" class="absolute left-2 md:left-8 z-30 p-3 text-primary-container bg-[#0A0C10]/50 rounded-full hover:text-[#0A0C10] hover:bg-primary-container transition-all shadow-[0_0_10px_rgba(0,0,0,0.5)]">
                     <span class="material-symbols-outlined text-4xl">arrow_back_ios_new</span>
                 </button>
+                <!-- Projeto 1: NexusFinance -->
                 <div class="carousel-item absolute glass-panel rounded-lg overflow-hidden flex flex-col w-[320px] md:w-[420px] h-[450px] md:h-[500px] transition-colors duration-300" 
-                     data-i18n-title="proj1_title" data-title="QuestionMaker"
+                     data-i18n-title="proj1_title" data-title="NexusFinance"
                      data-i18n-desc="proj1_desc" data-desc=""
                      data-i18n-tech="proj1_tech" data-tech=""
-                     data-img="images/projects/questionmaker.png"
-                     data-github=""
-                     data-demo="">
+                     data-i18n-img="proj1_img" data-img="images/projects/nexusfinance.png"
+                     data-i18n-github="proj1_github" data-github=""
+                     data-i18n-demo="proj1_demo" data-demo=""
+                     data-placeholder-tag="01 // LOCAL-FIRST FINTECH"
+                     data-placeholder-sub="FASTAPI • REACT • TYPESCRIPT">
                     <div class="w-full h-48 md:h-56 bg-surface-variant overflow-hidden">
-                        <img alt="Project 1" class="w-full h-full object-cover pointer-events-none" src="images/projects/questionmaker_home.png"/>
+                        <img alt="Project 1" class="w-full h-full object-cover pointer-events-none" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 9'%3E%3Crect width='16' height='9' fill='%230A0C10'/%3E%3C/svg%3E"/>
                     </div>
-                    <div class="p-6 md:p-8 flex flex-col gap-4 flex-grow bg-[#111418]">
-                        <h3 class="card-title font-h3 text-2xl text-primary-container pointer-events-none" data-i18n="proj1_title"></h3>
-                        <p class="card-desc font-body-md text-on-surface-variant text-sm pointer-events-none" data-i18n="proj1_short"></p>
+                    <div class="p-6 md:p-7 flex flex-col gap-3 flex-grow bg-[#111418]">
+                        <h3 class="card-title font-h3 text-xl md:text-2xl text-primary-container pointer-events-none" data-i18n="proj1_title">NexusFinance</h3>
+                        <p class="card-desc font-body-md text-on-surface-variant text-sm pointer-events-none leading-relaxed" data-i18n="proj1_short"></p>
                         <div class="flex flex-wrap gap-2 mt-auto pointer-events-none">
                             <span class="px-3 py-1 bg-[#161B22] border-l-2 border-primary-container font-code-sm text-xs font-bold tracking-widest text-on-surface uppercase">Python</span>
+                            <span class="px-3 py-1 bg-[#161B22] border-l-2 border-primary-container font-code-sm text-xs font-bold tracking-widest text-on-surface uppercase">FastAPI</span>
+                            <span class="px-3 py-1 bg-[#161B22] border-l-2 border-primary-container font-code-sm text-xs font-bold tracking-widest text-on-surface uppercase">React</span>
+                            <span class="px-3 py-1 bg-[#161B22] border-l-2 border-primary-container font-code-sm text-xs font-bold tracking-widest text-on-surface uppercase">TypeScript</span>
                         </div>
                     </div>
                 </div>
+
+                <!-- Projeto 2: Assistente (AI Assistant) -->
                 <div class="carousel-item absolute glass-panel rounded-lg overflow-hidden flex flex-col w-[320px] md:w-[420px] h-[450px] md:h-[500px] transition-colors duration-300" 
-                     data-i18n-title="proj2_title" data-title=""
+                     data-i18n-title="proj2_title" data-title="Assistente (AI Assistant)"
                      data-i18n-desc="proj2_desc" data-desc=""
                      data-i18n-tech="proj2_tech" data-tech=""
-                     data-img="images/projects/minervaai.png"
-                     data-github="https://github.com/DanielLS2000/MinervaChessAI"
-                     data-demo="">
+                     data-i18n-img="proj2_img" data-img=""
+                     data-i18n-github="proj2_github" data-github=""
+                     data-i18n-demo="proj2_demo" data-demo=""
+                     data-placeholder-tag="02 // AI TOOL ROUTING"
+                     data-placeholder-sub="PYTHON • SQLITE • LLM TOOLS">
                     <div class="w-full h-48 md:h-56 bg-surface-variant overflow-hidden">
-                        <img alt="Project 2" class="w-full h-full object-cover pointer-events-none" src="images/projects/minervaai.png"/>
+                        <img alt="Project 2" class="w-full h-full object-cover pointer-events-none" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 9'%3E%3Crect width='16' height='9' fill='%230A0C10'/%3E%3C/svg%3E"/>
                     </div>
-                    <div class="p-6 md:p-8 flex flex-col gap-4 flex-grow bg-[#111418]">
-                        <h3 class="card-title font-h3 text-2xl text-primary-container pointer-events-none" data-i18n="proj2_title"></h3>
-                        <p class="card-desc font-body-md text-on-surface-variant text-sm pointer-events-none" data-i18n="proj2_short"></p>
+                    <div class="p-6 md:p-7 flex flex-col gap-3 flex-grow bg-[#111418]">
+                        <h3 class="card-title font-h3 text-xl md:text-2xl text-primary-container pointer-events-none" data-i18n="proj2_title">Assistente (AI Assistant)</h3>
+                        <p class="card-desc font-body-md text-on-surface-variant text-sm pointer-events-none leading-relaxed" data-i18n="proj2_short"></p>
                         <div class="flex flex-wrap gap-2 mt-auto pointer-events-none">
                             <span class="px-3 py-1 bg-[#161B22] border-l-2 border-primary-container font-code-sm text-xs font-bold tracking-widest text-on-surface uppercase">Python</span>
+                            <span class="px-3 py-1 bg-[#161B22] border-l-2 border-primary-container font-code-sm text-xs font-bold tracking-widest text-on-surface uppercase">SQLite</span>
+                            <span class="px-3 py-1 bg-[#161B22] border-l-2 border-primary-container font-code-sm text-xs font-bold tracking-widest text-on-surface uppercase">LLM Routing</span>
                         </div>
                     </div>
                 </div>
-                
+
+                <!-- Projeto 3: NF-e / Olist Tiny ERP Pre-Processor -->
                 <div class="carousel-item absolute glass-panel rounded-lg overflow-hidden flex flex-col w-[320px] md:w-[420px] h-[450px] md:h-[500px] transition-colors duration-300" 
-                     data-i18n-title="proj3_title" data-title=""
+                     data-i18n-title="proj3_title" data-title="NF-e / Olist Tiny ERP Pre-Processor"
                      data-i18n-desc="proj3_desc" data-desc=""
                      data-i18n-tech="proj3_tech" data-tech=""
-                     data-img="images/projects/pricetracker.png"
-                     data-github="https://github.com/DanielLS2000/AmazonPriceTracker"
-                     data-demo="">
+                     data-i18n-img="proj3_img" data-img="images/projects/productparser.png"
+                     data-i18n-github="proj3_github" data-github="https://github.com/DanielLS2000/NexusFinance"
+                     data-i18n-demo="proj3_demo" data-demo=""
+                     data-placeholder-tag="03 // XML &amp; ERP ETL"
+                     data-placeholder-sub="PYTHON • XML • OLIST TINY ERP">
                     <div class="w-full h-48 md:h-56 bg-surface-variant overflow-hidden">
-                        <img alt="Project 3" class="w-full h-full object-cover pointer-events-none" src="images/projects/pricetracker.png"/>
+                        <img alt="Project 3" class="w-full h-full object-cover pointer-events-none" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 9'%3E%3Crect width='16' height='9' fill='%230A0C10'/%3E%3C/svg%3E"/>
                     </div>
-                    <div class="p-6 md:p-8 flex flex-col gap-4 flex-grow bg-[#111418]">
-                        <h3 class="card-title font-h3 text-2xl text-primary-container pointer-events-none" data-i18n="proj3_title"></h3>
-                        <p class="card-desc font-body-md text-on-surface-variant text-sm pointer-events-none" data-i18n="proj3_short"></p>
+                    <div class="p-6 md:p-7 flex flex-col gap-3 flex-grow bg-[#111418]">
+                        <h3 class="card-title font-h3 text-xl md:text-2xl text-primary-container pointer-events-none" data-i18n="proj3_title">NF-e / Olist Tiny ERP Pre-Processor</h3>
+                        <p class="card-desc font-body-md text-on-surface-variant text-sm pointer-events-none leading-relaxed" data-i18n="proj3_short"></p>
                         <div class="flex flex-wrap gap-2 mt-auto pointer-events-none">
                             <span class="px-3 py-1 bg-[#161B22] border-l-2 border-primary-container font-code-sm text-xs font-bold tracking-widest text-on-surface uppercase">Python</span>
-                            <span class="px-3 py-1 bg-[#161B22] border-l-2 border-primary-container font-code-sm text-xs font-bold tracking-widest text-on-surface uppercase">SQLite</span>
+                            <span class="px-3 py-1 bg-[#161B22] border-l-2 border-primary-container font-code-sm text-xs font-bold tracking-widest text-on-surface uppercase">XML</span>
+                            <span class="px-3 py-1 bg-[#161B22] border-l-2 border-primary-container font-code-sm text-xs font-bold tracking-widest text-on-surface uppercase">ETL</span>
+                            <span class="px-3 py-1 bg-[#161B22] border-l-2 border-primary-container font-code-sm text-xs font-bold tracking-widest text-on-surface uppercase">Tiny ERP</span>
                         </div>
                     </div>
                 </div>
 
+                <!-- Projeto 4: QuestionMaker -->
                 <div class="carousel-item absolute glass-panel rounded-lg overflow-hidden flex flex-col w-[320px] md:w-[420px] h-[450px] md:h-[500px] transition-colors duration-300" 
-                     data-i18n-title="proj4_title" data-title=""
+                     data-i18n-title="proj4_title" data-title="QuestionMaker"
                      data-i18n-desc="proj4_desc" data-desc=""
                      data-i18n-tech="proj4_tech" data-tech=""
-                     data-img="images/projects/amazonclone.png"
-                     data-github="https://github.com/DanielLS2000/AmazonClone"
-                     data-demo="">
+                     data-i18n-img="proj4_img" data-img="images/projects/questionmaker.png"
+                     data-i18n-github="proj4_github" data-github=""
+                     data-i18n-demo="proj4_demo" data-demo=""
+                     data-placeholder-tag="04 // AI DESKTOP APP"
+                     data-placeholder-sub="PYTHON • PYSIDE6 • AI MODELS">
                     <div class="w-full h-48 md:h-56 bg-surface-variant overflow-hidden">
-                        <img alt="Project 4" class="w-full h-full object-cover pointer-events-none" src="images/projects/amazonclone.png"/>
+                        <img alt="Project 4" class="w-full h-full object-cover pointer-events-none" src="images/projects/questionmaker_home.png"/>
                     </div>
-                    <div class="p-6 md:p-8 flex flex-col gap-4 flex-grow bg-[#111418]">
-                        <h3 class="card-title font-h3 text-2xl text-primary-container pointer-events-none" data-i18n="proj4_title"></h3>
-                        <p class="card-desc font-body-md text-on-surface-variant text-sm pointer-events-none" data-i18n="proj4_short"></p>
+                    <div class="p-6 md:p-7 flex flex-col gap-3 flex-grow bg-[#111418]">
+                        <h3 class="card-title font-h3 text-xl md:text-2xl text-primary-container pointer-events-none" data-i18n="proj4_title">QuestionMaker</h3>
+                        <p class="card-desc font-body-md text-on-surface-variant text-sm pointer-events-none leading-relaxed" data-i18n="proj4_short"></p>
                         <div class="flex flex-wrap gap-2 mt-auto pointer-events-none">
-                            <span class="px-3 py-1 bg-[#161B22] border-l-2 border-primary-container font-code-sm text-xs font-bold tracking-widest text-on-surface uppercase">JavaScript</span>
-                            <span class="px-3 py-1 bg-[#161B22] border-l-2 border-primary-container font-code-sm text-xs font-bold tracking-widest text-on-surface uppercase">Firebase</span>
+                            <span class="px-3 py-1 bg-[#161B22] border-l-2 border-primary-container font-code-sm text-xs font-bold tracking-widest text-on-surface uppercase">Python</span>
+                            <span class="px-3 py-1 bg-[#161B22] border-l-2 border-primary-container font-code-sm text-xs font-bold tracking-widest text-on-surface uppercase">PySide6</span>
+                            <span class="px-3 py-1 bg-[#161B22] border-l-2 border-primary-container font-code-sm text-xs font-bold tracking-widest text-on-surface uppercase">AI</span>
+                            <span class="px-3 py-1 bg-[#161B22] border-l-2 border-primary-container font-code-sm text-xs font-bold tracking-widest text-on-surface uppercase">Desktop</span>
                         </div>
                     </div>
                 </div>
 
+                <!-- Projeto 5: WooCommerce Storefront & ERP Rollout -->
                 <div class="carousel-item absolute glass-panel rounded-lg overflow-hidden flex flex-col w-[320px] md:w-[420px] h-[450px] md:h-[500px] transition-colors duration-300" 
-                     data-i18n-title="proj5_title" data-title=""
+                     data-i18n-title="proj5_title" data-title="WooCommerce Storefront &amp; ERP Rollout"
                      data-i18n-desc="proj5_desc" data-desc=""
                      data-i18n-tech="proj5_tech" data-tech=""
-                     data-img="images/projects/djavu_2.png"
-                     data-github="https://github.com/es20231/eqp3"
-                     data-demo="">
+                     data-i18n-img="proj5_img" data-img=""
+                     data-i18n-github="proj5_github" data-github=""
+                     data-i18n-demo="proj5_demo" data-demo=""
+                     data-placeholder-tag="05 // E-COMMERCE &amp; RETAIL ERP"
+                     data-placeholder-sub="WORDPRESS • WOOCOMMERCE • PYTHON">
                     <div class="w-full h-48 md:h-56 bg-surface-variant overflow-hidden">
-                        <img alt="Project 4" class="w-full h-full object-cover pointer-events-none" src="images/projects/djavu.gif"/>
+                        <img alt="Project 5" class="w-full h-full object-cover pointer-events-none" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 9'%3E%3Crect width='16' height='9' fill='%230A0C10'/%3E%3C/svg%3E"/>
                     </div>
-                    <div class="p-6 md:p-8 flex flex-col gap-4 flex-grow bg-[#111418]">
-                        <h3 class="card-title font-h3 text-2xl text-primary-container pointer-events-none" data-i18n="proj4_title"></h3>
-                        <p class="card-desc font-body-md text-on-surface-variant text-sm pointer-events-none" data-i18n="proj4_short"></p>
+                    <div class="p-6 md:p-7 flex flex-col gap-3 flex-grow bg-[#111418]">
+                        <h3 class="card-title font-h3 text-xl md:text-2xl text-primary-container pointer-events-none" data-i18n="proj5_title">WooCommerce Storefront &amp; ERP Rollout</h3>
+                        <p class="card-desc font-body-md text-on-surface-variant text-sm pointer-events-none leading-relaxed" data-i18n="proj5_short"></p>
                         <div class="flex flex-wrap gap-2 mt-auto pointer-events-none">
-                            <span class="px-3 py-1 bg-[#161B22] border-l-2 border-primary-container font-code-sm text-xs font-bold tracking-widest text-on-surface uppercase">JavaScript</span>
+                            <span class="px-3 py-1 bg-[#161B22] border-l-2 border-primary-container font-code-sm text-xs font-bold tracking-widest text-on-surface uppercase">WordPress</span>
+                            <span class="px-3 py-1 bg-[#161B22] border-l-2 border-primary-container font-code-sm text-xs font-bold tracking-widest text-on-surface uppercase">WooCommerce</span>
                             <span class="px-3 py-1 bg-[#161B22] border-l-2 border-primary-container font-code-sm text-xs font-bold tracking-widest text-on-surface uppercase">Python</span>
-                            <span class="px-3 py-1 bg-[#161B22] border-l-2 border-primary-container font-code-sm text-xs font-bold tracking-widest text-on-surface uppercase">SQLite</span>
+                            <span class="px-3 py-1 bg-[#161B22] border-l-2 border-primary-container font-code-sm text-xs font-bold tracking-widest text-on-surface uppercase">ERP</span>
                         </div>
                     </div>
                 </div>
@@ -308,7 +337,7 @@
             <div class="glass-panel p-8 md:p-10 rounded-lg mb-4 hover:border-primary-container/30 transition-colors">
                 <h3 class="font-h3 text-2xl text-primary-container mb-4" data-i18n="about_title">PRAZER, SOU DANIEL!</h3>
                 <p class="font-body-md text-on-surface-variant leading-relaxed text-sm md:text-base" data-i18n="about_text">
-                    Olá! Sou Daniel Lima, cientista da computação e desenvolvedor de software focado em resolver problemas arquiteturais complexos. Minha atuação transita entre o desenvolvimento de APIs robustas, configuração de infraestrutura em nuvem, integrações nativas de IA e soluções móveis. Gosto de enxergar a tecnologia como uma ferramenta para construir ecossistemas funcionais — seja orquestrando a sincronização de dados offline com dispositivos IoT e FastAPI, seja desenvolvendo plataformas corporativas rápidas para clientes em WordPress. Fora das telas de código, sou fascinado por design narrativo: dedico boa parte do meu tempo livre desenvolvendo sistemas de <i>worldbuilding</i> estruturados para cenários de RPG de mesa e planejando campanhas épicas em jogos de grande estratégia.
+                    Olá! Sou Daniel Lima, cientista da computação e engenheiro de software full-stack focado em construir aplicações sólidas de ponta a ponta. Trabalho com Python (FastAPI), TypeScript/React, Node.js e bancos de dados SQL (PostgreSQL e SQLite), além de operar infraestrutura Linux com Nginx, SSL e pipelines CI/CD. No dia a dia, também desenvolvo automações de dados e integrações com ERP, bem como arquiteturas de integração e roteamento de ferramentas com LLMs. Fora do código, dedico tempo livre a <i>worldbuilding</i> e jogos de estratégia.
                 </p>
             </div>
 
@@ -325,7 +354,7 @@
                             <div class="flex flex-col gap-1">
                                 <span class="font-label-caps text-on-surface-variant text-xs tracking-widest" data-i18n="edu_badge">FORMATURA</span>
                                 <span class="font-body-md text-on-surface font-medium" data-i18n="edu_course">Bacharelado em Ciência da Computação</span>
-                                <span class="text-[10px] font-mono tracking-widest uppercase opacity-50 mt-1" data-i18n="edu_uni">Universidade Federal do Piauí - Jul 2025</span>
+                                <span class="text-[10px] font-mono tracking-widest uppercase opacity-50 mt-1" data-i18n="edu_uni">Universidade Federal do Piauí (UFPI) — Jul 2025</span>
                             </div>
                         </li>
                     </ul>
@@ -339,14 +368,14 @@
                         <li class="flex flex-col gap-1 relative pl-6">
                             <div class="absolute left-[-2px] top-1.5 w-2 h-2 rounded-full bg-[#111318] border border-primary-container z-10"></div>
                             <span class="font-label-caps text-on-surface-variant text-xs tracking-widest" data-i18n="exp_badge_1">ATUAL</span>
-                            <span class="font-body-md text-on-surface font-medium" data-i18n="exp_role_1">Desenvolvedor Freelance</span>
-                            <p class="text-sm text-on-surface-variant mt-1" data-i18n="exp_desc_1">Gerenciamento de integrações, criação de APIs, soluções nativas, páginas WordPress e desenvolvimento web.</p>
+                            <span class="font-body-md text-on-surface font-medium" data-i18n="exp_role_1">Desenvolvedor Freelance &amp; Full-Stack</span>
+                            <p class="text-sm text-on-surface-variant mt-1" data-i18n="exp_desc_1">Desenvolvimento de aplicações web, APIs, automações em Python (incluindo processamento XML/NF-e e integração com ERP), lojas WordPress/WooCommerce e administração de servidores Linux (Nginx, SSL, CI/CD).</p>
                         </li>
                         <li class="flex flex-col gap-1 relative pl-6 mt-4">
                             <div class="absolute left-[-2px] top-1.5 w-2 h-2 rounded-full bg-[#111318] border border-outline-variant z-10"></div>
                             <span class="font-label-caps text-on-surface-variant text-xs tracking-widest" data-i18n="exp_badge_2">BOLSISTA</span>
                             <span class="font-body-md text-on-surface font-medium" data-i18n="exp_role_2">Desenvolvedor de Software e Infraestrutura</span>
-                            <p class="text-sm text-on-surface-variant mt-1" data-i18n="exp_desc_2">Implementação de infraestrutura local via hipervisores e soluções IoT utilizando Raspberry Pi. Integração de sensores GPS e sistemas de armazenamento embarcado para coleta de dados.</p>
+                            <p class="text-sm text-on-surface-variant mt-1" data-i18n="exp_desc_2">Implementação de infraestrutura local com hipervisores e soluções IoT com Raspberry Pi, sensores GPS e armazenamento embarcado para coleta de dados.</p>
                         </li>
                     </ul>
                 </div>
@@ -430,39 +459,44 @@
 
     <script>
         // ==========================================
-        // 1. SISTEMA DE TRADUÇÃO (i18n)
+        // 1. SISTEMA DE TRADUÇÃO (i18n) E PROJETOS
         // ==========================================
+        // Dica: Para adicionar screenshots ou links (GitHub/Demo) de projetos públicos,
+        // preencha projX_img / projX_github / projX_demo abaixo ou os atributos
+        // data-img / data-github / data-demo diretamente nos cards do carrossel.
         const translations = {
             pt: {
+                page_title: "Daniel Lima | Portfólio Full-Stack",
                 nav_about: "SOBRE",
                 nav_projects: "PROJETOS",
                 nav_contact: "CONTATO",
                 btn_resume: "CURRÍCULO",
+                hero_subtitle: "Desenvolvedor Full-Stack • Python & TypeScript • Infraestrutura Linux • Automação & IA",
                 hero_projects: "PROJETOS",
                 hero_about: "SOBRE",
                 hero_contact: "CONTATO",
                 sec_projects: "PROJETOS",
                 sec_about: "SOBRE",
                 sec_contact: "CONTATO",
-                
+
                 // Textos Sobre Mim
-                about_title: "PRAZER, SOU DANIEL !",
-                about_text: "Olá! Sou Daniel Lima, cientista da computação e desenvolvedor de software focado em resolver problemas arquiteturais complexos. Minha atuação varia entre o desenvolvimento de APIs robustas, configuração de infraestrutura em nuvem, integrações nativas de IA e soluções desktop. Gosto de enxergar a tecnologia como uma ferramenta para construir ecossistemas funcionais e harmonicos.",
-                
-                // Formação & Exp
+                about_title: "PRAZER, SOU DANIEL!",
+                about_text: "Olá! Sou Daniel Lima, cientista da computação e engenheiro de software full-stack focado em construir aplicações sólidas de ponta a ponta. Trabalho com Python (FastAPI), TypeScript/React, Node.js e bancos de dados SQL (PostgreSQL e SQLite), além de operar infraestrutura Linux com Nginx, SSL e pipelines CI/CD. No dia a dia, também desenvolvo automações de dados e integrações com ERP, bem como arquiteturas de integração e roteamento de ferramentas com LLMs. Fora do código, dedico tempo livre a <i>worldbuilding</i> e jogos de estratégia.",
+
+                // Formação & Experiência
                 edu_title: "FORMAÇÃO",
                 edu_badge: "FORMATURA",
                 edu_course: "Bacharelado em Ciência da Computação",
-                edu_uni: "Universidade Federal do Piauí - Jul 2025",
+                edu_uni: "Universidade Federal do Piauí (UFPI) — Jul 2025",
                 exp_title: "EXPERIÊNCIA",
                 exp_badge_1: "ATUAL",
-                exp_role_1: "Desenvolvedor Freelance",
-                exp_desc_1: "Gerenciamento de integrações, criação de APIs, soluções nativas, páginas WordPress e desenvolvimento web.",
+                exp_role_1: "Desenvolvedor Freelance & Full-Stack",
+                exp_desc_1: "Desenvolvimento de aplicações web, APIs, automações em Python (incluindo processamento XML/NF-e e integração com ERP), lojas WordPress/WooCommerce e administração de servidores Linux (Nginx, SSL, CI/CD).",
                 exp_badge_2: "BOLSISTA",
                 exp_role_2: "Desenvolvedor de Software e Infraestrutura",
-                exp_desc_2: "Implementação de infraestrutura local via hipervisores e soluções IoT utilizando Raspberry Pi. Integração de sensores GPS e sistemas de armazenamento embarcado para coleta de dados.",
-                
-                // Formato Contato
+                exp_desc_2: "Implementação de infraestrutura local com hipervisores e soluções IoT com Raspberry Pi, sensores GPS e armazenamento embarcado para coleta de dados.",
+
+                // Formulário de Contato
                 form_name_lbl: "Nome",
                 form_name_plc: "Insira seu nome",
                 form_email_lbl: "Email",
@@ -473,37 +507,54 @@
                 footer_rights: "© 2026 DANIEL LIMA DE SOUSA. TODOS OS DIREITOS RESERVADOS.",
                 swipe_hint: "Deslize para navegar ou clique para expandir",
 
-                // Projetos Individuais
-                proj1_title: "QuestionMaker",
-                proj1_short: "Aplicativo Desktop para criação de questões academicas com integração com IA.",
-                proj1_desc: "O QuestionMaker é uma aplicação Desktop desenvolvida para a geração, edição e gestão de questões académicas. Utilizando Inteligência Artificial (modelos da Google e OpenRouter), o sistema acelera a criação de conteúdos educacionais com uma interface simples, rápida e adaptável.",
-                proj1_tech: "Python, PySide6, Requests, Google Apps Script, PyInstaller & Inno Setup",
+                // Projetos Individuais (title, short, desc, tech, img, github, demo)
+                proj1_title: "NexusFinance",
+                proj1_short: "Aplicação web local-first para controle financeiro e de investimentos com snapshots mensais, câmbio USD/BRL e rebalanceamento.",
+                proj1_desc: "Aplicação web local-first (preparada para hospedagem) voltada ao controle financeiro pessoal e gestão de investimentos. Inclui snapshots mensais, registros de compras e vendas, splits e dividendos, conversão de câmbio USD/BRL, metas de rebalanceamento e fluxo completo de cartão de crédito.",
+                proj1_tech: "Python, FastAPI, SQLAlchemy, PostgreSQL/SQLite, React, TypeScript",
+                proj1_img: "",
+                proj1_github: "",
+                proj1_demo: "",
 
-                proj2_title: "MinervaChessAI",
-                proj2_short: "Uma inteligencia artificial capaz de jogar xadrez, com a possibilidade de jogar contra um jogador, contra si mesma e contra o bot de xadrez StockFish.",
-                proj2_desc: "A MinervaChessAI foi desenvolvida para uma competição de xadrez de IA no ICEV, o projeto consiste de uma IA capaz de jogar xadrez desenvolvida por mim mesmo, com opções para jogar contra um usuario, contra si mesma e contra a IA do StockFish, na epoca considerada a mais poderosa IA de Xadrez.",
-                proj2_tech: "Python, Chess, PyQt5",
+                proj2_title: "Assistente (AI Assistant)",
+                proj2_short: "Assistente virtual pessoal em Python com persistência SQLite, busca full-text em notas, busca web e roteamento de ferramentas com LLMs.",
+                proj2_desc: "Assistente virtual pessoal desenvolvido em Python com persistência em SQLite e busca full-text em notas. Integra busca web via ddgs, proteções SSRF para requisições externas e arquitetura modular de roteamento de ferramentas (tool routing) com LLMs.",
+                proj2_tech: "Python, SQLite, LLM Tool Routing",
+                proj2_img: "",
+                proj2_github: "",
+                proj2_demo: "",
 
-                proj3_title: "PriceTracker",
-                proj3_short: "Um aplicativo WebScrapper que registra os preços de um produto e mostra sua variação ao longo do tempo.",
-                proj3_desc: "Este projeto foi desenvolvido como um exercício de web scraping. Trata-se de uma aplicação web que utiliza Python para obter dados da loja da Amazon e exibi-los ao usuário. Ela também oferece a opção de cadastrar um termo de busca para ser rastreado ao longo do tempo, além de um script que realiza o rastreamento dos termos de busca cadastrados, salvando o preço ao longo do tempo.",
-                proj3_tech: "Python, SQLite, BeautifulSoup, Playwright",
+                proj3_title: "NF-e / Olist Tiny ERP Pre-Processor",
+                proj3_short: "Utilitário Python para processar XML de NF-e, resolver conflitos de GTIN/EAN, agrupar grades e gerar planilhas para o Olist Tiny ERP.",
+                proj3_desc: "Pipeline em Python para pré-processar arquivos XML de NF-e de fornecedores, resolver conflitos de GTIN/EAN contra catálogos legados, agrupar grades de calçados e vestuário, aplicar regras de precificação e desconto e gerar planilhas prontas para importação no Olist Tiny ERP.",
+                proj3_tech: "Python, XML, ETL, Tiny ERP",
+                proj3_img: "",
+                proj3_github: "",
+                proj3_demo: "",
 
-                proj4_title: "AmazonClone",
-                proj4_short: "Um simples clone da página inicial da Amazon e alguns recursos como carrinho de compras.",
-                proj4_desc: "Este projeto foi desenvolvido como um exercício de web development. Trata-se de uma aplicação web que tenta imitar a pagina da amazon com todas suas features envolvendo navegação, paginas de produto e carrinho de compras.",
-                proj4_tech: "JavaScript, HTML/CSS, ReactJS, Firebase",
+                proj4_title: "QuestionMaker",
+                proj4_short: "Aplicativo Desktop para criação de questões acadêmicas com integração com IA.",
+                proj4_desc: "O QuestionMaker é uma aplicação Desktop desenvolvida para a geração, edição e gestão de questões acadêmicas. Utilizando Inteligência Artificial (modelos da Google e OpenRouter), o sistema acelera a criação de conteúdos educacionais com uma interface simples, rápida e adaptável.",
+                proj4_tech: "Python, PySide6, Requests, Google Apps Script, PyInstaller & Inno Setup",
+                proj4_img: "images/projects/questionmaker.png",
+                proj4_github: "",
+                proj4_demo: "",
 
-                proj5_title: "Djavu",
-                proj5_short: "Um projeto da faculdade onde tive de trabalhar num grupo de 5 para fazer um clone do Instagram.",
-                proj5_desc: "Este é um projeto desenvolvido como parte da disciplina de Engenharia de Software II na Universidade Federal do Piauí (UFPI). Djavú é um clone do Instagram, ou seja, uma rede social de compartilhamento de fotos. Feito com Backend em Flask e Frontend em ReactJS, o programa conta com todas as funcionalidades padrão do instagram, desde autenticação, a envio e publicação de fotos, comentarios e timeline.",
-                proj5_tech: "JavaScript, HTML/CSS, ReactJS, Python, SQLite, Flask",
+                proj5_title: "WooCommerce Storefront & ERP Rollout",
+                proj5_short: "Criação de loja virtual em WordPress/WooCommerce combinada à implantação e otimização operacional de ERP no varejo.",
+                proj5_desc: "Criação e configuração de loja virtual em WordPress/WooCommerce aliadas à implantação, padronização de catálogo e otimização operacional de ERP no varejo, com apoio de automações em Python para rotinas de dados.",
+                proj5_tech: "WordPress, WooCommerce, Python, ERP",
+                proj5_img: "",
+                proj5_github: "",
+                proj5_demo: "",
             },
             en: {
+                page_title: "Daniel Lima | Full-Stack Developer Portfolio",
                 nav_about: "ABOUT",
                 nav_projects: "PROJECTS",
                 nav_contact: "CONTACT",
                 btn_resume: "RESUME",
+                hero_subtitle: "Full-Stack Developer • Python & TypeScript • Linux Infrastructure • Automation & AI",
                 hero_projects: "PROJECTS",
                 hero_about: "ABOUT",
                 hero_contact: "CONTACT",
@@ -511,24 +562,24 @@
                 sec_about: "ABOUT",
                 sec_contact: "CONTACT",
 
-                // Textos Sobre Mim
-                about_title: "NICE TO MEET YOU, I'M DANIEL",
-                about_text: "Hello! I'm Daniel Lima, a computer scientist and software developer focused on solving complex architectural problems. My work ranges from building robust APIs and configuring cloud infrastructure to native AI integrations and desktop solutions. I like to view technology as a tool to build functional and harmonious ecosystems.",
+                // About Me
+                about_title: "NICE TO MEET YOU, I'M DANIEL!",
+                about_text: "Hello! I'm Daniel Lima, a computer scientist and full-stack software engineer focused on building reliable end-to-end applications. My stack spans Python (FastAPI), TypeScript/React, Node.js, and SQL databases (PostgreSQL and SQLite), alongside Linux server infrastructure with Nginx, SSL, and CI/CD pipelines. I also build data and ERP automation workflows as well as LLM integrations and tool-routing systems. Outside of coding, I enjoy <i>worldbuilding</i> and strategy games.",
 
-                // Formação & Exp
+                // Education & Experience
                 edu_title: "EDUCATION",
                 edu_badge: "GRADUATION",
                 edu_course: "Bachelor's in Computer Science",
-                edu_uni: "Federal University of Piauí - Jul 2025",
+                edu_uni: "Federal University of Piauí (UFPI) — Jul 2025",
                 exp_title: "EXPERIENCE",
                 exp_badge_1: "CURRENT",
-                exp_role_1: "Freelance Developer",
-                exp_desc_1: "Management of integrations, API creation, native solutions, WordPress pages, and web development.",
+                exp_role_1: "Freelance & Full-Stack Developer",
+                exp_desc_1: "Development of web applications, APIs, Python automation workflows (including NF-e XML processing and ERP integration), WordPress/WooCommerce storefronts, and Linux server administration (Nginx, SSL, CI/CD).",
                 exp_badge_2: "SCHOLAR",
                 exp_role_2: "Software & Infrastructure Developer",
-                exp_desc_2: "Implementation of local infrastructure via hypervisors and IoT solutions using Raspberry Pi. Integration of GPS sensors and embedded storage systems for data collection.",
-                
-                // Formato Contato
+                exp_desc_2: "Implementation of local infrastructure with hypervisors and IoT solutions using Raspberry Pi, GPS sensors, and embedded storage for data collection.",
+
+                // Contact Form
                 form_name_lbl: "Name",
                 form_name_plc: "Enter your name",
                 form_email_lbl: "Email",
@@ -539,139 +590,263 @@
                 footer_rights: "© 2026 DANIEL LIMA DE SOUSA. ALL RIGHTS RESERVED.",
                 swipe_hint: "Swipe to navigate or click to expand",
 
-                // Projetos Individuais
-                proj1_title: "QuestionMaker",
-                proj1_short: "Desktop application for creating academic questions with AI integration.",
-                proj1_desc: "QuestionMaker is a Desktop application developed for generating, editing, and managing academic questions. Using Artificial Intelligence (Google and OpenRouter models), the system accelerates the creation of educational content with a simple, fast, and adaptable interface.",
-                proj1_tech: "Python, PySide6, Requests, Google Apps Script, PyInstaller & Inno Setup",
+                // Individual Projects (title, short, desc, tech, img, github, demo)
+                proj1_title: "NexusFinance",
+                proj1_short: "Local-first web app for personal finance and investment tracking with monthly snapshots, USD/BRL FX, and rebalancing targets.",
+                proj1_desc: "Local-first (deployment-ready) web application for personal finance and investment portfolio management. Supports monthly snapshots, buy/sell transactions, splits and dividends, USD/BRL currency conversion, rebalancing targets, and credit card billing workflows.",
+                proj1_tech: "Python, FastAPI, SQLAlchemy, PostgreSQL/SQLite, React, TypeScript",
+                proj1_img: "",
+                proj1_github: "",
+                proj1_demo: "",
 
-                proj2_title: "MinervaChessAI",
-                proj2_short: "An artificial intelligence capable of playing chess, with the option to play against a human, itself, and the StockFish chess bot.",
-                proj2_desc: "MinervaChessAI was developed for an AI chess competition at ICEV. The project consists of a chess-playing AI developed entirely by me, featuring options to play against a user, against itself, and against StockFish, which at the time was considered the most powerful chess AI.",
-                proj2_tech: "Python, Chess, PyQt5",
+                proj2_title: "Assistente (AI Assistant)",
+                proj2_short: "Personal AI assistant in Python with SQLite persistence, full-text note search, web search, SSRF guards, and LLM tool routing.",
+                proj2_desc: "Personal virtual assistant built in Python featuring SQLite persistence and full-text search across notes. Integrates web search via ddgs, SSRF protections for outbound requests, and modular LLM tool routing.",
+                proj2_tech: "Python, SQLite, LLM Tool Routing",
+                proj2_img: "",
+                proj2_github: "",
+                proj2_demo: "",
 
-                proj3_title: "PriceTracker",
-                proj3_short: "A WebScraper application that records product prices and displays their variation over time.",
-                proj3_desc: "This project was developed as a web scraping exercise. It's a web application that uses Python to fetch data from the Amazon store and display it to the user. It also offers the option to register a search term to be tracked over time, along with a script that tracks the registered search terms, saving the price history over time.",
-                proj3_tech: "Python, SQLite, BeautifulSoup, Playwright",
+                proj3_title: "NF-e / Olist Tiny ERP Pre-Processor",
+                proj3_short: "Python utility to process supplier NF-e XML files, resolve GTIN/EAN conflicts, group size grids, and export Olist Tiny ERP sheets.",
+                proj3_desc: "Python ETL utility built to parse supplier NF-e XML files, resolve GTIN/EAN conflicts against legacy catalogs, group footwear and apparel size grids, apply pricing and discount rules, and generate ready-to-import spreadsheets for Olist Tiny ERP.",
+                proj3_tech: "Python, XML, ETL, Tiny ERP",
+                proj3_img: "",
+                proj3_github: "",
+                proj3_demo: "",
 
-                proj4_title: "AmazonClone",
-                proj4_short: "A simple clone of the Amazon homepage with features like a shopping cart.",
-                proj4_desc: "This project was developed as a web development exercise. It's a web application that attempts to mimic the Amazon website with all its features, including navigation, product pages, and a shopping cart.",
-                proj4_tech: "JavaScript, HTML/CSS, ReactJS, Firebase",
+                proj4_title: "QuestionMaker",
+                proj4_short: "Desktop application for creating academic questions with AI integration.",
+                proj4_desc: "QuestionMaker is a Desktop application developed for generating, editing, and managing academic questions. Using Artificial Intelligence (Google and OpenRouter models), the system accelerates the creation of educational content with a simple, fast, and adaptable interface.",
+                proj4_tech: "Python, PySide6, Requests, Google Apps Script, PyInstaller & Inno Setup",
+                proj4_img: "images/projects/questionmaker.png",
+                proj4_github: "",
+                proj4_demo: "",
 
-                proj5_title: "Djavu",
-                proj5_short: "A college project where I worked in a group of 5 to build an Instagram clone.",
-                proj5_desc: "This project was developed as part of the Software Engineering II course at the Federal University of Piauí (UFPI). Djavú is an Instagram clone, a photo-sharing social network. Built with a Flask Backend and ReactJS Frontend, the application features all standard Instagram functionalities, from authentication to uploading and publishing photos, comments, and a timeline.",
-                proj5_tech: "JavaScript, HTML/CSS, ReactJS, Python, SQLite, Flask",
+                proj5_title: "WooCommerce Storefront & ERP Rollout",
+                proj5_short: "WordPress/WooCommerce storefront creation paired with retail ERP rollout and operational workflow optimization.",
+                proj5_desc: "End-to-end creation of a WordPress/WooCommerce online storefront combined with retail ERP rollout, catalog standardization, and operational workflow optimization supported by Python data automation.",
+                proj5_tech: "WordPress, WooCommerce, Python, ERP",
+                proj5_img: "",
+                proj5_github: "",
+                proj5_demo: "",
             }
         };
 
+        // ==========================================
+        // 2. GLITCH EFEITO (BILÍNGUE) & PLACEHOLDERS
+        // ==========================================
+        const techStacks = {
+            pt: ["Engenharia Full-Stack", "Python & FastAPI", "IA & Tool Routing", "Linux & DevOps", "ERP & Automação de Dados"],
+            en: ["Full-Stack Engineering", "Python & FastAPI", "AI & Tool Routing", "Linux & DevOps", "ERP & Data Automation"]
+        };
+        let currentLang = 'pt';
+        let techIndex = 0;
+        const glitchElement = document.getElementById("tech-glitch-text");
+
+        const carouselContainer = document.getElementById('carousel-container');
+        const carouselItems = Array.from(document.querySelectorAll('.carousel-item'));
+
+        function escapeXml(str) {
+            return String(str || '')
+                .replace(/&/g, '&amp;')
+                .replace(/</g, '&lt;')
+                .replace(/>/g, '&gt;')
+                .replace(/"/g, '&quot;')
+                .replace(/'/g, '&#39;');
+        }
+
+        function buildProjectPlaceholder(title, tag, subtitle) {
+            const safeTitle = escapeXml(title);
+            const safeTag = escapeXml(tag || 'PROJECT PREVIEW');
+            const safeSub = escapeXml(subtitle || 'SOFTWARE ENGINEERING');
+            const titleSize = title.length > 28 ? 30 : (title.length > 20 ? 36 : 42);
+            const svg = `
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+                    <defs>
+                        <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" stop-color="#0A0C10"/>
+                            <stop offset="100%" stop-color="#111822"/>
+                        </linearGradient>
+                        <radialGradient id="glow" cx="50%" cy="45%" r="55%">
+                            <stop offset="0%" stop-color="#00f0ff" stop-opacity="0.16"/>
+                            <stop offset="100%" stop-color="#00f0ff" stop-opacity="0"/>
+                        </radialGradient>
+                        <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+                            <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#00f0ff" stroke-opacity="0.08" stroke-width="1"/>
+                        </pattern>
+                    </defs>
+                    <rect width="800" height="450" fill="url(#bg)"/>
+                    <rect width="800" height="450" fill="url(#grid)"/>
+                    <rect width="800" height="450" fill="url(#glow)"/>
+                    <rect x="28" y="28" width="744" height="394" rx="10" fill="none" stroke="#00f0ff" stroke-opacity="0.22" stroke-width="1.5"/>
+                    <path d="M 28 64 L 28 28 L 64 28 M 736 28 L 772 28 L 772 64 M 772 386 L 772 422 L 736 422 M 64 422 L 28 422 L 28 386" fill="none" stroke="#00f0ff" stroke-opacity="0.7" stroke-width="2.5"/>
+                    <text x="56" y="74" fill="#00f0ff" fill-opacity="0.85" font-family="monospace" font-size="16" font-weight="700" letter-spacing="3">${safeTag}</text>
+                    <circle cx="728" cy="68" r="5" fill="#00f0ff" fill-opacity="0.85"/>
+                    <line x1="56" y1="94" x2="744" y2="94" stroke="#00f0ff" stroke-opacity="0.15" stroke-width="1"/>
+                    <text x="400" y="226" text-anchor="middle" fill="#e2e2e8" font-family="Space Grotesk, Inter, sans-serif" font-size="${titleSize}" font-weight="700" letter-spacing="-0.5">${safeTitle}</text>
+                    <line x1="330" y1="254" x2="470" y2="254" stroke="#00f0ff" stroke-opacity="0.7" stroke-width="2"/>
+                    <text x="400" y="294" text-anchor="middle" fill="#00f0ff" fill-opacity="0.9" font-family="monospace" font-size="16" font-weight="700" letter-spacing="3">${safeSub}</text>
+                </svg>
+            `.trim();
+            return `data:image/svg+xml;charset=UTF-8,${encodeURIComponent(svg)}`;
+        }
+
+        function setImageWithFallback(imgEl, src, fallbackSrc) {
+            if (!imgEl) return;
+            imgEl.onerror = () => {
+                if (imgEl.src !== fallbackSrc) {
+                    imgEl.onerror = null;
+                    imgEl.src = fallbackSrc;
+                }
+            };
+            imgEl.src = src || fallbackSrc;
+        }
+
+        // Preserva valores iniciais definidos diretamente no HTML dos cards
+        carouselItems.forEach(item => {
+            item.dataset.htmlImg = item.getAttribute('data-img') || '';
+            item.dataset.htmlGithub = item.getAttribute('data-github') || '';
+            item.dataset.htmlDemo = item.getAttribute('data-demo') || '';
+            const cardImg = item.querySelector('img');
+            const initialSrc = cardImg ? (cardImg.getAttribute('src') || '') : '';
+            item.dataset.htmlThumb = initialSrc && !initialSrc.startsWith('data:') ? initialSrc : '';
+        });
+
+        let activeModalItem = null;
+
         function setLanguage(lang) {
+            const safeLang = translations[lang] ? lang : 'pt';
+            currentLang = safeLang;
+
+            // 0. Atualiza idioma do documento e título da aba
+            document.documentElement.lang = safeLang === 'pt' ? 'pt-BR' : 'en';
+            if (translations[safeLang].page_title) {
+                document.title = translations[safeLang].page_title;
+            }
+
             // 1. Traduz todos os textos visíveis com a tag data-i18n
             document.querySelectorAll('[data-i18n]').forEach(el => {
                 const key = el.getAttribute('data-i18n');
-                if (translations[lang][key]) {
+                if (translations[safeLang][key]) {
                     if (el.tagName === 'INPUT' || el.tagName === 'TEXTAREA') {
-                        el.placeholder = translations[lang][key];
+                        el.placeholder = translations[safeLang][key];
                     } else {
-                        el.innerHTML = translations[lang][key];
+                        el.innerHTML = translations[safeLang][key];
                     }
                 }
             });
 
-            // 2. Atualiza os dados "invisíveis" dos cards para quando o Modal for aberto
-            document.querySelectorAll('.carousel-item').forEach(item => {
+            // 2. Atualiza os dados dos cards (título, descrição, stack, imagem/placeholder e links)
+            carouselItems.forEach(item => {
                 const titleKey = item.getAttribute('data-i18n-title');
                 const descKey = item.getAttribute('data-i18n-desc');
                 const techKey = item.getAttribute('data-i18n-tech');
+                const imgKey = item.getAttribute('data-i18n-img');
+                const githubKey = item.getAttribute('data-i18n-github');
+                const demoKey = item.getAttribute('data-i18n-demo');
 
-                if (titleKey) {
-                    item.setAttribute('data-title', translations[lang][titleKey]);
-                    const titleEl = item.querySelector('.card-title');
-                    if (titleEl) titleEl.innerText = translations[lang][titleKey];
-                }
-                if (descKey) {
-                    item.setAttribute('data-desc', translations[lang][descKey]);
-                }
-                if (techKey) {
-                    item.setAttribute('data-tech', translations[lang][techKey]);
-                }
+                const title = (titleKey && translations[safeLang][titleKey]) || item.getAttribute('data-title') || '';
+                const desc = (descKey && translations[safeLang][descKey]) || item.getAttribute('data-desc') || '';
+                const tech = (techKey && translations[safeLang][techKey]) || item.getAttribute('data-tech') || '';
+                const img = (imgKey && translations[safeLang][imgKey]) || item.dataset.htmlImg || '';
+                const github = (githubKey && translations[safeLang][githubKey]) || item.dataset.htmlGithub || '';
+                const demo = (demoKey && translations[safeLang][demoKey]) || item.dataset.htmlDemo || '';
+
+                item.setAttribute('data-title', title);
+                item.setAttribute('data-desc', desc);
+                item.setAttribute('data-tech', tech);
+                item.setAttribute('data-img', img);
+                item.setAttribute('data-github', github);
+                item.setAttribute('data-demo', demo);
+
+                const titleEl = item.querySelector('.card-title');
+                if (titleEl && title) titleEl.innerText = title;
+
+                const placeholderUri = buildProjectPlaceholder(
+                    title,
+                    item.getAttribute('data-placeholder-tag'),
+                    item.getAttribute('data-placeholder-sub')
+                );
+                item.dataset.placeholderImg = placeholderUri;
+
+                const cardImg = item.querySelector('img');
+                const thumbSrc = item.dataset.htmlThumb || img;
+                setImageWithFallback(cardImg, thumbSrc, placeholderUri);
             });
 
-            // 3. Estiliza as bandeiras de idioma
-            document.getElementById('btn-pt').classList.toggle('opacity-40', lang !== 'pt');
-            document.getElementById('btn-en').classList.toggle('opacity-40', lang !== 'en');
-
-            // 4. Update Resume Link
-            const resumeBtn = document.getElementById('resume-btn');
-            if (resumeBtn) {
-                resumeBtn.href = lang === 'pt' ? './curriculos/curriculo_pt.pdf' : './curriculos/curriculo_eng.pdf';
+            // 3. Atualiza imediatamente o texto glitch para o idioma ativo
+            const activeStack = techStacks[safeLang];
+            if (glitchElement && activeStack && activeStack.length) {
+                techIndex = techIndex % activeStack.length;
+                glitchElement.innerText = activeStack[techIndex];
             }
 
-            localStorage.setItem('portfolio_lang', lang);
+            // 4. Estiliza as bandeiras de idioma
+            document.getElementById('btn-pt').classList.toggle('opacity-40', safeLang !== 'pt');
+            document.getElementById('btn-en').classList.toggle('opacity-40', safeLang !== 'en');
+
+            // 5. Atualiza link do currículo
+            const resumeBtn = document.getElementById('resume-btn');
+            if (resumeBtn) {
+                resumeBtn.href = safeLang === 'pt' ? './curriculos/curriculo_pt.pdf' : './curriculos/curriculo_eng.pdf';
+            }
+
+            // 6. Se o modal estiver aberto, sincroniza seu conteúdo no novo idioma
+            if (activeModalItem) {
+                populateModal(activeModalItem);
+            }
+
+            localStorage.setItem('portfolio_lang', safeLang);
         }
 
-        const savedLang = localStorage.getItem('portfolio_lang') || 'pt';
-        setLanguage(savedLang);
-
-
-        // ==========================================
-        // 2. GLITCH EFEITO
-        // ==========================================
-        const techStack = ["FullStack Development", "Cloud DevOps", "Desktop Development", "AI Integration", "Machine Learning"];
-        let techIndex = 0;
-        const glitchElement = document.getElementById("tech-glitch-text");
-
         setInterval(() => {
+            const activeStack = techStacks[currentLang] || techStacks.pt;
             glitchElement.classList.add("glitch-anim");
             setTimeout(() => {
-                techIndex = (techIndex + 1) % techStack.length;
-                glitchElement.innerText = techStack[techIndex];
-            }, 150); 
+                techIndex = (techIndex + 1) % activeStack.length;
+                glitchElement.innerText = activeStack[techIndex];
+            }, 150);
             setTimeout(() => glitchElement.classList.remove("glitch-anim"), 300);
         }, 3000);
 
         // ==========================================
         // 3. CARROSSEL DE PROJETOS E ARRASTE
         // ==========================================
-        const carouselContainer = document.getElementById('carousel-container');
-        const carouselItems = Array.from(document.querySelectorAll('.carousel-item'));
-        
-        let targetIndex = 1;      
-        let virtualIndex = 1;     
+        let targetIndex = 0;
+        let virtualIndex = 0;
         let isDragging = false;
         let startX = 0;
         let currentDragX = 0;
         let dragOffset = 0;
         let autoPlayId;
-        let hasDragged = false;   
+        let hasDragged = false;
 
         function renderCarousel() {
             if (!isDragging) {
-                virtualIndex += (targetIndex - virtualIndex) * 0.1; 
+                virtualIndex += (targetIndex - virtualIndex) * 0.1;
             } else {
-                const dragResistance = window.innerWidth * 0.22; 
+                const dragResistance = window.innerWidth * 0.22;
                 virtualIndex = targetIndex - (dragOffset / dragResistance);
             }
 
             const isMobile = window.innerWidth < 768;
-            const translateFactor = isMobile ? 85 : 95; 
+            const translateFactor = isMobile ? 85 : 95;
 
             carouselItems.forEach((item, i) => {
                 let vIndexMod = ((virtualIndex % carouselItems.length) + carouselItems.length) % carouselItems.length;
                 let diff = i - vIndexMod;
-                
+
                 while (diff > carouselItems.length / 2) diff -= carouselItems.length;
                 while (diff < -carouselItems.length / 2) diff += carouselItems.length;
 
                 let absDiff = Math.abs(diff);
                 let boundedDiff = Math.min(absDiff, 1);
-                
+
                 let scale = 1 - (0.25 * boundedDiff);
                 let opacity = 1 - (0.6 * boundedDiff);
                 let translateX = diff * translateFactor;
-                
+
                 if (absDiff > 1.2) opacity = 0;
 
                 let zIndex = absDiff < 0.5 ? 20 : 10;
@@ -689,11 +864,11 @@
         function moveNext() { targetIndex++; }
         function movePrev() { targetIndex--; }
 
-        document.getElementById('next-btn').addEventListener('click', (e) => { 
-            e.stopPropagation(); moveNext(); resetAutoPlay(); 
+        document.getElementById('next-btn').addEventListener('click', (e) => {
+            e.stopPropagation(); moveNext(); resetAutoPlay();
         });
-        document.getElementById('prev-btn').addEventListener('click', (e) => { 
-            e.stopPropagation(); movePrev(); resetAutoPlay(); 
+        document.getElementById('prev-btn').addEventListener('click', (e) => {
+            e.stopPropagation(); movePrev(); resetAutoPlay();
         });
 
         const handleDragStart = (x) => {
@@ -703,7 +878,7 @@
             currentDragX = x;
             dragOffset = 0;
             clearInterval(autoPlayId);
-            targetIndex = virtualIndex; 
+            targetIndex = virtualIndex;
         };
 
         const handleDragMove = (x) => {
@@ -716,8 +891,8 @@
         const handleDragEnd = () => {
             if (!isDragging) return;
             isDragging = false;
-            
-            const dragAmount = dragOffset; 
+
+            const dragAmount = dragOffset;
             if (dragAmount < -70) {
                 targetIndex = Math.ceil(targetIndex);
             } else if (dragAmount > 70) {
@@ -725,14 +900,14 @@
             } else {
                 targetIndex = Math.round(virtualIndex);
             }
-            
+
             resetAutoPlay();
         };
 
         carouselContainer.addEventListener('mousedown', (e) => handleDragStart(e.pageX));
         window.addEventListener('mousemove', (e) => handleDragMove(e.pageX));
         window.addEventListener('mouseup', handleDragEnd);
-        
+
         carouselContainer.addEventListener('touchstart', (e) => handleDragStart(e.touches[0].clientX), {passive: true});
         window.addEventListener('touchmove', (e) => handleDragMove(e.touches[0].clientX), {passive: true});
         window.addEventListener('touchend', handleDragEnd);
@@ -755,36 +930,41 @@
         const mGithub = document.getElementById('modal-github');
         const mDemo = document.getElementById('modal-demo');
 
+        function populateModal(item) {
+            mTitle.innerText = item.getAttribute('data-title');
+            mDesc.innerText = item.getAttribute('data-desc');
+            mTech.innerText = item.getAttribute('data-tech');
+            setImageWithFallback(mImg, item.getAttribute('data-img'), item.dataset.placeholderImg);
+
+            const gitUrl = item.getAttribute('data-github');
+            const demoUrl = item.getAttribute('data-demo');
+
+            if (gitUrl) {
+                mGithub.href = gitUrl;
+                mGithub.className = "px-6 py-3 border border-outline-variant hover:border-primary-container text-white hover:text-primary-container font-label-caps text-sm rounded transition-all flex items-center gap-2 tracking-widest";
+            } else {
+                mGithub.removeAttribute('href');
+                mGithub.className = "px-6 py-3 border border-outline-variant text-white font-label-caps text-sm rounded flex items-center gap-2 opacity-30 cursor-not-allowed pointer-events-none tracking-widest";
+            }
+
+            if (demoUrl) {
+                mDemo.href = demoUrl;
+                mDemo.className = "px-6 py-3 bg-primary-container text-[#0A0C10] hover:bg-white font-bold font-label-caps text-sm rounded transition-all flex items-center gap-2 tracking-widest hover:scale-105 hover:shadow-[0_0_15px_rgba(0,240,255,0.6)]";
+            } else {
+                mDemo.removeAttribute('href');
+                mDemo.className = "px-6 py-3 bg-primary-container text-[#0A0C10] font-bold font-label-caps text-sm rounded flex items-center gap-2 opacity-30 cursor-not-allowed pointer-events-none tracking-widest";
+            }
+        }
+
         carouselItems.forEach(item => {
             item.addEventListener('click', (e) => {
                 if (hasDragged) {
                     e.preventDefault();
                     return;
                 }
-                
-                mTitle.innerText = item.getAttribute('data-title');
-                mDesc.innerText = item.getAttribute('data-desc');
-                mTech.innerText = item.getAttribute('data-tech');
-                mImg.src = item.getAttribute('data-img');
 
-                const gitUrl = item.getAttribute('data-github');
-                const demoUrl = item.getAttribute('data-demo');
-
-                if(gitUrl) {
-                    mGithub.href = gitUrl;
-                    mGithub.className = "px-6 py-3 border border-outline-variant hover:border-primary-container text-white hover:text-primary-container font-label-caps text-sm rounded transition-all flex items-center gap-2 tracking-widest";
-                } else {
-                    mGithub.removeAttribute('href');
-                    mGithub.className = "px-6 py-3 border border-outline-variant text-white font-label-caps text-sm rounded flex items-center gap-2 opacity-30 cursor-not-allowed pointer-events-none tracking-widest";
-                }
-
-                if(demoUrl) {
-                    mDemo.href = demoUrl;
-                    mDemo.className = "px-6 py-3 bg-primary-container text-[#0A0C10] hover:bg-white font-bold font-label-caps text-sm rounded transition-all flex items-center gap-2 tracking-widest hover:scale-105 hover:shadow-[0_0_15px_rgba(0,240,255,0.6)]";
-                } else {
-                    mDemo.removeAttribute('href');
-                    mDemo.className = "px-6 py-3 bg-primary-container text-[#0A0C10] font-bold font-label-caps text-sm rounded flex items-center gap-2 opacity-30 cursor-not-allowed pointer-events-none tracking-widest";
-                }
+                activeModalItem = item;
+                populateModal(item);
 
                 modal.classList.remove('hidden');
                 modal.classList.add('flex');
@@ -793,18 +973,19 @@
                     modalContent.classList.remove('scale-95');
                     modalContent.classList.add('scale-100');
                 }, 10);
-                clearInterval(autoPlayId); 
+                clearInterval(autoPlayId);
             });
         });
 
         function fecharModal() {
+            activeModalItem = null;
             modal.classList.add('opacity-0');
             modalContent.classList.remove('scale-100');
             modalContent.classList.add('scale-95');
             setTimeout(() => {
                 modal.classList.add('hidden');
                 modal.classList.remove('flex');
-                startAutoPlay(); 
+                startAutoPlay();
             }, 300);
         }
 
@@ -812,6 +993,15 @@
         modal.addEventListener('click', (e) => {
             if (e.target === modal) fecharModal();
         });
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && !modal.classList.contains('hidden')) {
+                fecharModal();
+            }
+        });
+
+        // Inicializa idioma salvo (após todas as referências DOM estarem prontas)
+        const savedLang = localStorage.getItem('portfolio_lang') || 'pt';
+        setLanguage(savedLang);
     </script>
 </body>
 </html>
